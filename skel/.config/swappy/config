@@ -1,0 +1,6 @@
+# $HOME/.config/swappy/config
+# set for endeavouros-sway
+[Default]
+save_dir=$(xdg-user-dir PICTURES)/screenshots
+save_filename_format=screenshot_%Y-%m-%d_%H-%M-%S.png
+early_exit=true
