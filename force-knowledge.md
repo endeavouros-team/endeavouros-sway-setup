@@ -29,6 +29,9 @@ edit [~/.profile](https://github.com/endeavouros-team/endeavouros-sway-setup/blo
 # may needed in VMs to show cursor correctly
 export WLR_NO_HARDWARE_CURSORS=1
 ``` 
+
+And restart session or reboot.
+
 ---
 
 **Dive into configuring your Sway WM setup:**
