@@ -19,6 +19,16 @@ After saving the autostart config browser will not auto start at login:
 #exec firefox https://github.com/endeavouros-team/endeavouros-sway-setup/blob/main/force-knowledge.md
 ```
 
+## On a VM and cursor has issues showing, or behave bad?
+
+edit [~/.profile](https://github.com/endeavouros-team/endeavouros-sway-setup/blob/main/skel/.profile) like: `nano ~/.profile` or `xed ~/.profile` and uncomment (remove leading # in front of the line)
+
+```
+# uncomment if running in qemu and cursor is upside down
+#export WLR_RENDERER=pixman
+# may needed in VMs to show cursor correctly
+export WLR_NO_HARDWARE_CURSORS=1
+``` 
 ---
 
 **Dive into configuring your Sway WM setup:**
