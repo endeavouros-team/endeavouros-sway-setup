@@ -86,11 +86,10 @@ for_window [app_id=".*"] border none
 
 # default sway options for focus indicator
 # set transparency for unfocused windows
-exec python3 inactive-window-transparency.py -o 0.8
-# exclude apps that show changing content
-for_window [app_id="firefox"] opacy 1.0
-for_window [app_id="mpv"] opacy 1.0
-
+exec inactive-window-transparency.py -o 0.8
+# to exclude apps that show changing content, copy the script from
+# /usr/bin/inactive-window-transparency.py to ~/.local/bin/
+# and add them to EXCLUDED_APPS (firefox and mpv are already excluded)
 
 # swayfx only options for focus indicator
 # dim unfocused windows to indicate focused
