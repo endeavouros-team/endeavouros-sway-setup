@@ -1,6 +1,6 @@
 # EndeavourOS Sway setup
 
-![Stars](https://img.shields.io/github/stars/endeavouros-team/endeavouros-sway-setup.svg?style=flat) ![Forks](https://img.shields.io/github/forks/endeavouros-team/endeavouros-sway-setup.svg?style=flat) ![Contributors](https://img.shields.io/github/contributors/endeavouros-team/endeavouros-sway-setup.svg?style=flat) ![Maintenance](https://img.shields.io/maintenance/yes/2026.svg)
+![Stars](https://img.shields.io/github/stars/endeavouros-team/endeavouros-sway-setup.svg?style=flat) ![Forks](https://img.shields.io/github/forks/endeavouros-team/endeavouros-sway-setup.svg?style=flat) ![Contributors](https://img.shields.io/github/contributors/endeavouros-team/endeavouros-sway-setup.svg?style=flat) ![Maintenance](https://img.shields.io/maintenance/yes/2027.svg)
 
 Sway setup for EndeavourOS, evolved from the [i3 setup](https://github.com/endeavouros-team/endeavouros-i3wm-setup).
 
